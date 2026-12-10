@@ -233,12 +233,12 @@ class _LoginPageState extends State<LoginPage> {
                   CommonButton(
                     text: "LOGIN",
                     onPressed: () {
-                      if (emailController.text.trim().isEmpty ||
+                      if (emontroller.text.trim().isEmpty ||
                           passwordController.text.isEmpty) {
                         ScaffoldMessenger.of(context).showSnackBar(
                           const SnackBar(
                             content: Text("Please enter email and password"),
-                          ),
+                        
                         );
                       } else {
                         ScaffoldMessenger.of(context).showSnackBar(

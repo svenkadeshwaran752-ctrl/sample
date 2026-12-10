@@ -144,7 +144,7 @@ class WelcomePage extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 11,
                       letterSpacing: 2,
-                      color: Colors.grey,
+                      color: .grey,
                     ),
                   ),
 
